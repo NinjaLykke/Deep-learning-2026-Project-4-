@@ -1,0 +1,22 @@
+These are values manually copied after running the programs on HPC
+
+dpr_15_fiqa
+Train results: {'recall': 0.4950874309264937, 'precision': 0.09632727272727754, 'MRR': 0.3946038961038947}
+Val results: {'recall': 0.1230873015873016, 'precision': 0.027999999999999955, 'MRR': 0.10831666666666676}
+
+tf_idf_fiqa
+Train results: {'recall': 0.17400163491139736, 'precision': 0.038709090909089916, 'MRR': 0.15738686868686902}
+Val results: {'recall': 0.17318730158730156, 'precision': 0.03900000000000001, 'MRR': 0.16472857142857147}
+
+bm_25_fiqa
+Train results: {'recall': 0.3308065126487457, 'precision': 0.07334545454545653, 'MRR': 0.333357792207791}
+Val results: {'recall': 0.3313277278277279, 'precision': 0.07160000000000029, 'MRR': 0.3416515873015872}
+
+tf_idf_squad
+Val results: {'recall': 0.35931882686849576, 'precision': 0.03593188268685126, 'MRR': 0.13495138231893153}
+
+bm_25_squad
+Val results: {'recall': 0.7534531693472091, 'precision': 0.07534531693473155, 'MRR': 0.31413404213782786}
+
+dpr_squad
+Val results: {'recall': 0.30312204351939454, 'precision': 0.03031220435193986, 'MRR': 0.11009779850129925}
